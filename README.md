@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hey, I'm Kyle!<br><br>🚀 About Me:<br><br>💼 5th Year Computer Science Major at UBC <br>🛠️ Python, Node.js, React, C++, Java <br>🌱 Current Focus: Full-stack development, healthcare applications!<br><br>🤝 Let's Connect:<br>Open to collaboration! Reach me at kyledy.104@gmail.com.<br><br>Thanks for visiting! Let's create something awesome together.
+Hey, I'm Kyle!<br><br>🚀 About Me:<br><br>💼 Computer Science Graduate from UBC <br>🛠️ Python, Node.js, React, C++, Java <br>🌱 Current Focus: Full-stack development, healthcare applications!<br><br>🤝 Let's Connect:<br>Open to collaboration! Reach me at kyledy.104@gmail.com.<br><br>Thanks for visiting! Let's create something awesome together.
 
 
 ## 🌐 Socials:
